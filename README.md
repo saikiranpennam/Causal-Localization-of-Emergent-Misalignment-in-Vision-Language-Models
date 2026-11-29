@@ -1,5 +1,5 @@
 # Causal Localization of Emergent Misalignment in Vision Language Models
-Official research repository for Algoverse Research Group — containing code, experiments, datasets, and papers for the paper **Causal Localization of Emergent Misalignment in Vision Language Models**.
+Official research repository for Research Group — containing code, experiments, datasets, and papers for the paper **Causal Localization of Emergent Misalignment in Vision Language Models**.
 
 **Authors**: Arshia Mathur<sup>1*</sup>, Sai V.P.K. Pennam<sup>2*</sup>, Satyak Khare<sup>3</sup>, Rajdeep Singh<sup>4</sup>, Lin Li (Advisor)
 
